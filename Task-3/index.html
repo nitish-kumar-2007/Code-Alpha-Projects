@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-box">
+        <h1>Hi, I'm <span>Nitish Kumar</span></h1>
+        <p>
+            I am a passionate web developer focused on building modern,
+            responsive and user-friendly websites using web technologies.
+        </p>
+        <button onclick="goContact()">Contact Me</button>
+    </div>
+</section>
+
+<section class="about glass" id="about">
+    <div>
+        <h2>About Me</h2>
+        <p>
+            I am a BCA student with strong interest in web development.
+            I enjoy creating visually appealing and functional websites
+            using HTML, CSS, JavaScript and backend basics.
+        </p>
+    </div>
+    <div>
+        <h2>Education</h2>
+        <p>
+            Bachelor of Computer Applications (BCA)<br>
+            Focus on Web Technologies
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill glass">HTML5</div>
+        <div class="skill glass">CSS3</div>
+        <div class="skill glass">JavaScript</div>
+        <div class="skill glass">PHP</div>
+        <div class="skill glass">MySQL</div>
+        <div class="skill glass">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project glass">
+            <h3>Image Gallery</h3>
+            <p>Responsive gallery with lightbox, filters and animations.</p>
+        </div>
+        <div class="project glass">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio built using HTML, CSS and JavaScript.</p>
+        </div>
+        <div class="project glass">
+            <h3>Mini E-Commerce</h3>
+            <p>Shopping cart system using PHP and MySQL.</p>
+        </div>
+    </div>
+</section>
+
+<section class="resume glass">
+    <h2>Resume</h2>
+    <p>Click below to download my resume.</p>
+    <a href="#">Download Resume</a>
+</section>
+
+<section class="contact glass" id="contact">
+    <h2 style="text-align:center;">Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button class="submit" type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Nitish Kumar | Personal Portfolio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

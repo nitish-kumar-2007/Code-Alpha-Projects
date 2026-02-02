@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(45deg,#ff4e50,#f9d423,#1a1a2e,#0f3460,#53354a);
+    background-size:400% 400%;
+    animation:bgMove 20s ease infinite;
+    color:white;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* PLAYER */
+.player{
+    width:360px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(25px);
+    border-radius:30px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 25px 60px rgba(0,0,0,0.7);
+    transition:0.4s;
+}
+
+.player:hover{transform:scale(1.03);}
+
+.player img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:18px;
+    box-shadow:0 10px 25px rgba(99,102,241,0.6);
+}
+
+.rotate{
+    animation:spin 8s linear infinite;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.song-title{
+    font-size:22px;
+    font-weight:700;
+}
+
+.artist{
+    font-size:14px;
+    color:#c7d2fe;
+    margin-bottom:14px;
+}
+
+/* PROGRESS */
+.progress-container{
+    background:rgba(255,255,255,0.2);
+    height:8px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.progress{
+    height:8px;
+    width:0%;
+    border-radius:10px;
+    background:linear-gradient(90deg,#6366f1,#818cf8);
+}
+
+.time{
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    margin:6px 0 15px;
+}
+
+/* CONTROLS */
+.controls button{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    border:none;
+    margin:0 10px;
+    font-size:26px;
+    color:white;
+    background:linear-gradient(135deg,#6366f1,#818cf8);
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.controls button:hover{
+    transform:scale(1.15);
+}
+
+/* VOLUME */
+.volume{
+    margin-top:12px;
+    font-size:13px;
+}
+
+.volume input{
+    width:100%;
+}
+
+/* PLAYLIST */
+.playlist{
+    margin-top:20px;
+    max-height:180px;
+    overflow-y:auto;
+    text-align:left;
+}
+
+.playlist li{
+    list-style:none;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.playlist li:hover,
+.playlist .active{
+    background:linear-gradient(135deg,#6366f1,#818cf8);
+}
+
+@media(max-width:400px){
+    .player{width:90%;}
+    .player img{width:160px;height:160px;}
+}
